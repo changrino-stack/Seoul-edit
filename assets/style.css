@@ -67,7 +67,7 @@ a:hover { color: var(--accent-dark); }
   color: var(--ink); text-decoration: none; font-weight: 600;
 }
 .brand:hover { color: var(--ink); }
-.brand svg { width: 26px; height: 26px; flex: none; }
+.brand-dot { color: var(--accent); }
 
 .site-nav { display: flex; gap: 20px; flex-wrap: wrap; }
 .site-nav a {
@@ -148,7 +148,7 @@ h1, h2, h3, h4 { font-family: var(--serif); color: var(--ink); font-weight: 600;
 /* ---------- Principles strip ---------- */
 
 .principles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 26px; }
-.principle { border-top: 2px solid var(--ink); padding-top: 14px; }
+.principle { border-top: 1px solid var(--ink); padding-top: 14px; }
 .principle h3 { font-size: 17px; margin: 0 0 8px; letter-spacing: 0; }
 .principle p { margin: 0; font-size: 14.5px; color: var(--muted); line-height: 1.6; }
 .principle .num {
@@ -199,13 +199,13 @@ h1, h2, h3, h4 { font-family: var(--serif); color: var(--ink); font-weight: 600;
 }
 .disclosure-bar strong { color: var(--ink); }
 
-.hero-figure { margin: 34px 0 10px; max-width: 880px; }
+.hero-figure { margin: 34px 0 10px; max-width: 800px; }
 .hero-figure img {
-  width: min(100%, 430px); margin: 0 auto; border-radius: 14px;
+  width: min(100%, 420px); margin: 0; border-radius: 14px;
   border: 1px solid var(--line); box-shadow: 0 24px 50px -42px rgba(27,26,23,.7);
 }
 .hero-figure figcaption {
-  text-align: center; font-size: 13px; color: var(--muted); margin-top: 12px;
+  text-align: left; font-size: 13px; color: var(--muted); margin-top: 12px;
 }
 
 .article-body { font-size: 17.5px; }
@@ -259,7 +259,7 @@ td strong { color: var(--ink); }
 /* ---------- Pick blocks ---------- */
 
 .pick {
-  max-width: 880px;
+  max-width: 800px;
   margin: 44px 0 0; padding: 26px 26px 22px; background: var(--card);
   border: 1px solid var(--line); border-radius: 16px; scroll-margin-top: 90px;
 }
@@ -296,8 +296,8 @@ td strong { color: var(--ink); }
 .btn {
   display: inline-flex; align-items: center; gap: 9px;
   background: var(--ink); color: #fff; text-decoration: none;
-  padding: 11px 20px; border-radius: 999px;
-  font-size: 15px; font-weight: 600; letter-spacing: .01em;
+  padding: 10px 19px; border-radius: 999px;
+  font-size: 14.5px; font-weight: 600; letter-spacing: .01em;
   transition: background .16s ease, transform .16s ease;
 }
 .btn:hover { background: var(--accent); color: #fff; transform: translateY(-1px); }
@@ -353,7 +353,7 @@ td strong { color: var(--ink); }
 /* ---------- Prose pages (About / Disclosure) ---------- */
 
 .page-head { padding: 60px 0 10px; max-width: 760px; }
-.page-head h1 { font-size: clamp(32px, 4.6vw, 46px); line-height: 1.1; letter-spacing: -.018em; margin: 0 0 16px; }
+.page-head h1 { font-size: clamp(32px, 4.6vw, 46px); line-height: 1.1; letter-spacing: -.018em; margin: 0 0 16px; text-wrap: balance; }
 .page-head p { font-size: 19px; color: var(--ink-soft); margin: 0; }
 
 .page-body { max-width: var(--measure); font-size: 17.5px; padding: 20px 0 10px; }
