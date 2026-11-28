@@ -21,5 +21,5 @@ same five in its "Where to buy" list).
 
 ## Cache note
 
-`style.css` is linked with a `?v=3` query. When you edit the stylesheet, bump that number in
+`style.css` is linked with a `?v=4` query. When you edit the stylesheet, bump that number in
 the four HTML files so returning visitors load the new CSS.
