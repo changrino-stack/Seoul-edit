@@ -103,6 +103,7 @@ h1, h2, h3, h4 { font-family: var(--serif); color: var(--ink); font-weight: 600;
   font-size: 15px; color: var(--muted); margin: 0;
 }
 .hero-note strong { color: var(--ink); font-weight: 600; }
+.hero-note a { white-space: nowrap; }
 
 /* ---------- Section heads ---------- */
 
