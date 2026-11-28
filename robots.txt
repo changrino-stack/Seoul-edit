@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://changrino-stack.github.io/seoul-edit/sitemap.xml
+Sitemap: https://changrino-stack.github.io/Seoul-edit/sitemap.xml
