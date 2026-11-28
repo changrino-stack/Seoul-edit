@@ -18,3 +18,8 @@ All Amazon product links use `https://www.amazon.com/dp/{ASIN}`. Before the site
 publicly, append the Associates tracking parameter to each one, e.g.
 `https://www.amazon.com/dp/B0G616CQHX?tag=yourtag-20` (five links in the article, plus the
 same five in its "Where to buy" list).
+
+## Cache note
+
+`style.css` is linked with a `?v=2` query. When you edit the stylesheet, bump that number in
+the four HTML files so returning visitors load the new CSS.
