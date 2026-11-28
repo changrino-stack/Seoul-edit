@@ -8,7 +8,8 @@ step, no external requests.
     posts/best-korean-sunscreens-amazon-2026.html           article no. 1
     about.html, disclosure.html                             site pages
     assets/style.css, assets/favicon.svg                    styles and icon
-    assets/best-korean-sunscreens-2026-pin.png              social/Pinterest image
+    assets/best-korean-sunscreens-2026-pin.png               social/Pinterest image (og:image, 1024×1536)
+    assets/best-korean-sunscreens-2026-pin.jpg               same image, 96 KB, used on the pages
     robots.txt, sitemap.xml                                 search-engine basics
 
 ## Editing an article
