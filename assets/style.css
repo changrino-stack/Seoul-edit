@@ -100,10 +100,10 @@ h1, h2, h3, h4 { font-family: var(--serif); color: var(--ink); font-weight: 600;
 
 .hero-note {
   border-left: 2px solid var(--accent); padding: 4px 0 4px 18px;
-  font-size: 15px; color: var(--muted); margin: 0;
+  font-size: 15px; color: var(--muted); margin: 0; line-height: 1.72;
 }
 .hero-note strong { color: var(--ink); font-weight: 600; }
-.hero-note a { white-space: nowrap; }
+.hero-note a { white-space: nowrap; display: inline-block; }
 
 /* ---------- Section heads ---------- */
 
