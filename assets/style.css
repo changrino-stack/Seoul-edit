@@ -386,7 +386,7 @@ td strong { color: var(--ink); }
 .badge {
   display: inline-block; font-family: var(--sans); font-size: 10.5px; font-weight: 700;
   letter-spacing: .12em; text-transform: uppercase; padding: 3px 8px; border-radius: 4px;
-  background: #eee7db; color: #5f594f; vertical-align: 2px; margin-left: 8px;
+  background: #eee7db; color: #5f594f; vertical-align: 2px; margin-left: 8px; white-space: nowrap;
 }
 .badge-rank { background: var(--ink); color: #fff; }
 .badge-warn { background: var(--accent); color: #fff; }
