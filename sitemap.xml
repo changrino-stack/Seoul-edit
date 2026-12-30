@@ -2,12 +2,32 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://changrino-stack.github.io/Seoul-edit/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://changrino-stack.github.io/Seoul-edit/travel.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://changrino-stack.github.io/Seoul-edit/posts/seoul-day-trips-2026.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://changrino-stack.github.io/Seoul-edit/posts/korea-tax-refund-shopping-2026.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://changrino-stack.github.io/Seoul-edit/posts/korean-street-food-markets-2026.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://changrino-stack.github.io/Seoul-edit/posts/seoul-subway-taxi-2026.html</loc>
+    <lastmod>2026-12-30</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
